@@ -2606,8 +2606,8 @@
     "category": "league",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2026-12-21T07:30:00+00:00",
-    "registered_user_count": 1,
-    "starting_player_count": 1
+    "registered_user_count": 2,
+    "starting_player_count": 2
   },
   {
     "id": 1007143,
@@ -3726,8 +3726,8 @@
     "category": "league",
     "event_status": "EVENT_FINISHED",
     "start_datetime": "2026-12-12T02:00:00+00:00",
-    "registered_user_count": 13,
-    "starting_player_count": 13
+    "registered_user_count": 14,
+    "starting_player_count": 14
   },
   {
     "id": 1232230,
@@ -3764,10 +3764,10 @@
     "store_id": 67783,
     "name": "Lorcana Casual Play",
     "category": "league",
-    "event_status": "REGISTRATION_OPEN",
+    "event_status": "EVENT_FINISHED",
     "start_datetime": "2026-12-18T09:30:00+00:00",
-    "registered_user_count": 0,
-    "starting_player_count": 0
+    "registered_user_count": 16,
+    "starting_player_count": 16
   },
   {
     "id": 1233057,
@@ -4466,6 +4466,16 @@
     "category": "league",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-02-05T08:00:00+00:00",
+    "registered_user_count": 0,
+    "starting_player_count": 0
+  },
+  {
+    "id": 1330390,
+    "store_id": 347,
+    "name": "Friday Night Lorcana",
+    "category": "league",
+    "event_status": "REGISTRATION_OPEN",
+    "start_datetime": "2027-02-12T08:00:00+00:00",
     "registered_user_count": 0,
     "starting_player_count": 0
   },
@@ -8206,8 +8216,8 @@
     "category": "championship",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-01-02T01:00:00+00:00",
-    "registered_user_count": 6,
-    "starting_player_count": 6
+    "registered_user_count": 7,
+    "starting_player_count": 7
   },
   {
     "id": 1260349,
@@ -13540,16 +13550,6 @@
     "starting_player_count": 11
   },
   {
-    "id": 1220708,
-    "store_id": 64204,
-    "name": "Tuesday recurring",
-    "category": "league",
-    "event_status": "REGISTRATION_OPEN",
-    "start_datetime": "2026-12-15T05:30:00+00:00",
-    "registered_user_count": 0,
-    "starting_player_count": 0
-  },
-  {
     "id": 1231712,
     "store_id": 64204,
     "name": "Tuesday recurring",
@@ -15514,10 +15514,10 @@
     "store_id": 17675,
     "name": "Locana Friday Night.",
     "category": "league",
-    "event_status": "REGISTRATION_OPEN",
+    "event_status": "EVENT_FINISHED",
     "start_datetime": "2026-12-18T07:30:00+00:00",
-    "registered_user_count": 0,
-    "starting_player_count": 0
+    "registered_user_count": 8,
+    "starting_player_count": 8
   },
   {
     "id": 1328667,
@@ -15596,6 +15596,16 @@
     "category": "league",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-02-05T07:30:00+00:00",
+    "registered_user_count": 0,
+    "starting_player_count": 0
+  },
+  {
+    "id": 1330557,
+    "store_id": 17675,
+    "name": "Locana Friday Night.",
+    "category": "league",
+    "event_status": "REGISTRATION_OPEN",
+    "start_datetime": "2027-02-12T07:30:00+00:00",
     "registered_user_count": 0,
     "starting_player_count": 0
   },
@@ -17224,10 +17234,10 @@
     "store_id": 24107,
     "name": "Friday Afternoon Weekly Play Lorcana",
     "category": "league",
-    "event_status": "REGISTRATION_OPEN",
+    "event_status": "EVENT_FINISHED",
     "start_datetime": "2026-12-18T07:30:00+00:00",
-    "registered_user_count": 0,
-    "starting_player_count": 0
+    "registered_user_count": 4,
+    "starting_player_count": 4
   },
   {
     "id": 1236849,
@@ -17296,6 +17306,16 @@
     "category": "league",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-02-05T07:30:00+00:00",
+    "registered_user_count": 0,
+    "starting_player_count": 0
+  },
+  {
+    "id": 1330422,
+    "store_id": 24107,
+    "name": "Friday Afternoon Weekly Play Lorcana",
+    "category": "league",
+    "event_status": "REGISTRATION_OPEN",
+    "start_datetime": "2027-02-12T07:30:00+00:00",
     "registered_user_count": 0,
     "starting_player_count": 0
   },
@@ -17790,16 +17810,6 @@
     "starting_player_count": 12
   },
   {
-    "id": 1087537,
-    "store_id": 24716,
-    "name": "Friday Night Lorcana",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2026-10-09T08:30:00+00:00",
-    "registered_user_count": 9,
-    "starting_player_count": 9
-  },
-  {
     "id": 1087536,
     "store_id": 24716,
     "name": "Friday Night Lorcana",
@@ -17808,6 +17818,16 @@
     "start_datetime": "2026-10-09T08:30:00+00:00",
     "registered_user_count": 0,
     "starting_player_count": 0
+  },
+  {
+    "id": 1087537,
+    "store_id": 24716,
+    "name": "Friday Night Lorcana",
+    "category": "league",
+    "event_status": "EVENT_FINISHED",
+    "start_datetime": "2026-10-09T08:30:00+00:00",
+    "registered_user_count": 9,
+    "starting_player_count": 9
   },
   {
     "id": 1087538,
@@ -17936,8 +17956,8 @@
     "category": "league",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2026-12-18T08:30:00+00:00",
-    "registered_user_count": 1,
-    "starting_player_count": 1
+    "registered_user_count": 0,
+    "starting_player_count": 0
   },
   {
     "id": 1236932,
@@ -18026,6 +18046,16 @@
     "category": "league",
     "event_status": "REGISTRATION_CLOSED",
     "start_datetime": "2027-02-07T01:00:00+00:00",
+    "registered_user_count": 0,
+    "starting_player_count": 0
+  },
+  {
+    "id": 1330501,
+    "store_id": 24716,
+    "name": "Friday Night Lorcana",
+    "category": "league",
+    "event_status": "REGISTRATION_OPEN",
+    "start_datetime": "2027-02-12T08:30:00+00:00",
     "registered_user_count": 0,
     "starting_player_count": 0
   },
@@ -20096,8 +20126,8 @@
     "category": "championship",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-01-09T23:00:00+00:00",
-    "registered_user_count": 2,
-    "starting_player_count": 2
+    "registered_user_count": 3,
+    "starting_player_count": 3
   },
   {
     "id": 1280898,
@@ -28420,16 +28450,6 @@
     "starting_player_count": 8
   },
   {
-    "id": 1220800,
-    "store_id": 2227,
-    "name": "[Format Coconut] @Good Games Box Hill",
-    "category": "league",
-    "event_status": "REGISTRATION_OPEN",
-    "start_datetime": "2026-12-15T07:00:00+00:00",
-    "registered_user_count": 0,
-    "starting_player_count": 0
-  },
-  {
     "id": 1228042,
     "store_id": 2227,
     "name": "Lorcana Weekly Constructed @ Good Games Box Hill",
@@ -30880,6 +30900,16 @@
     "starting_player_count": 0
   },
   {
+    "id": 1329986,
+    "store_id": 2236,
+    "name": "Disney Lorcana - Constructed - Weekly event",
+    "category": "league",
+    "event_status": "REGISTRATION_OPEN",
+    "start_datetime": "2027-02-12T07:00:00+00:00",
+    "registered_user_count": 0,
+    "starting_player_count": 0
+  },
+  {
     "id": 840224,
     "store_id": 2239,
     "name": "Friday Morning Attack of the Vine! Set Championship",
@@ -32670,16 +32700,6 @@
     "starting_player_count": 7
   },
   {
-    "id": 174389,
-    "store_id": 2244,
-    "name": "Good Games Newcastle - Sealed - Fabled Prerelease",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2025-08-30T03:30:00+00:00",
-    "registered_user_count": 6,
-    "starting_player_count": 6
-  },
-  {
     "id": 174386,
     "store_id": 2244,
     "name": "Good Games Newcastle - Pack Rush - Fabled Prerelease",
@@ -32688,6 +32708,16 @@
     "start_datetime": "2025-08-30T03:30:00+00:00",
     "registered_user_count": 0,
     "starting_player_count": 0
+  },
+  {
+    "id": 174389,
+    "store_id": 2244,
+    "name": "Good Games Newcastle - Sealed - Fabled Prerelease",
+    "category": "league",
+    "event_status": "EVENT_FINISHED",
+    "start_datetime": "2025-08-30T03:30:00+00:00",
+    "registered_user_count": 6,
+    "starting_player_count": 6
   },
   {
     "id": 178304,
@@ -33038,16 +33068,6 @@
     "start_datetime": "2026-10-31T03:30:00+00:00",
     "registered_user_count": 4,
     "starting_player_count": 4
-  },
-  {
-    "id": 1247805,
-    "store_id": 2244,
-    "name": "Lorcana Locals 7.11.26",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2026-11-07T03:30:00+00:00",
-    "registered_user_count": 3,
-    "starting_player_count": 3
   },
   {
     "id": 1303339,
@@ -35686,8 +35706,8 @@
     "category": "championship",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-01-23T00:00:00+00:00",
-    "registered_user_count": 11,
-    "starting_player_count": 11
+    "registered_user_count": 12,
+    "starting_player_count": 12
   },
   {
     "id": 1299213,
@@ -39500,16 +39520,6 @@
     "starting_player_count": 6
   },
   {
-    "id": 1249187,
-    "store_id": 24261,
-    "name": "Lorcana Sunday",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2026-11-08T01:00:00+00:00",
-    "registered_user_count": 1,
-    "starting_player_count": 1
-  },
-  {
     "id": 939927,
     "store_id": 24261,
     "name": "Sunday Lorcana @ Hobby Lords",
@@ -39660,9 +39670,9 @@
     "starting_player_count": 0
   },
   {
-    "id": 1249110,
+    "id": 1167876,
     "store_id": 24261,
-    "name": "Sunday Hyperia City Set Championship",
+    "name": "Sunday Afternoon Hyperia City Set Championship",
     "category": "championship",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-01-17T00:00:00+00:00",
@@ -39670,9 +39680,9 @@
     "starting_player_count": 0
   },
   {
-    "id": 1167876,
+    "id": 1249110,
     "store_id": 24261,
-    "name": "Sunday Afternoon Hyperia City Set Championship",
+    "name": "Sunday Hyperia City Set Championship",
     "category": "championship",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-01-17T00:00:00+00:00",
@@ -40770,6 +40780,16 @@
     "starting_player_count": 0
   },
   {
+    "id": 1329999,
+    "store_id": 54041,
+    "name": "Friday Hobby Lords Constructed",
+    "category": "league",
+    "event_status": "REGISTRATION_OPEN",
+    "start_datetime": "2027-02-12T05:30:00+00:00",
+    "registered_user_count": 0,
+    "starting_player_count": 0
+  },
+  {
     "id": 855006,
     "store_id": 64390,
     "name": "Hobby Lords Hastings - Disney Lorcana League",
@@ -40843,16 +40863,6 @@
     "id": 1244956,
     "store_id": 64390,
     "name": "Thursday Evening Weekly Play (Constructed)",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2026-11-05T05:30:00+00:00",
-    "registered_user_count": 5,
-    "starting_player_count": 5
-  },
-  {
-    "id": 1244955,
-    "store_id": 64390,
-    "name": "Thursday Evening Unstructured / Player List Only",
     "category": "league",
     "event_status": "EVENT_FINISHED",
     "start_datetime": "2026-11-05T05:30:00+00:00",
@@ -41626,6 +41636,16 @@
     "category": "league",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-02-05T06:00:00+00:00",
+    "registered_user_count": 0,
+    "starting_player_count": 0
+  },
+  {
+    "id": 1330086,
+    "store_id": 59381,
+    "name": "Weekly Lorcana league",
+    "category": "league",
+    "event_status": "REGISTRATION_OPEN",
+    "start_datetime": "2027-02-12T06:00:00+00:00",
     "registered_user_count": 0,
     "starting_player_count": 0
   },
@@ -43040,16 +43060,6 @@
     "starting_player_count": 7
   },
   {
-    "id": 1247351,
-    "store_id": 2463,
-    "name": "Learn-to-Play",
-    "category": "league",
-    "event_status": "REGISTRATION_OPEN",
-    "start_datetime": "2026-12-13T00:30:00+00:00",
-    "registered_user_count": 0,
-    "starting_player_count": 0
-  },
-  {
     "id": 1224551,
     "store_id": 2463,
     "name": "Friday Night - Lorcana League",
@@ -43064,10 +43074,10 @@
     "store_id": 2463,
     "name": "Friday Evening World Championship Celebration: Infinity",
     "category": "championship",
-    "event_status": "REGISTRATION_OPEN",
+    "event_status": "EVENT_FINISHED",
     "start_datetime": "2026-12-18T05:45:00+00:00",
-    "registered_user_count": 0,
-    "starting_player_count": 0
+    "registered_user_count": 9,
+    "starting_player_count": 9
   },
   {
     "id": 1235029,
@@ -45510,16 +45520,6 @@
     "starting_player_count": 4
   },
   {
-    "id": 1246419,
-    "store_id": 2464,
-    "name": "Friday Night Lorcana",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2026-11-06T05:30:00+00:00",
-    "registered_user_count": 2,
-    "starting_player_count": 2
-  },
-  {
     "id": 163576,
     "store_id": 2465,
     "name": "Reign Of Jafar Set Championship",
@@ -45990,16 +45990,6 @@
     "starting_player_count": 0
   },
   {
-    "id": 801029,
-    "store_id": 2465,
-    "name": "Lorcana Weekly Play at HM.",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2026-08-18T06:45:00+00:00",
-    "registered_user_count": 1,
-    "starting_player_count": 1
-  },
-  {
     "id": 710748,
     "store_id": 2465,
     "name": "HM Constructed Tuesday",
@@ -46010,14 +46000,14 @@
     "starting_player_count": 7
   },
   {
-    "id": 728896,
+    "id": 801029,
     "store_id": 2465,
-    "name": "HM Constructed Tuesday",
+    "name": "Lorcana Weekly Play at HM.",
     "category": "league",
     "event_status": "EVENT_FINISHED",
-    "start_datetime": "2026-08-25T06:45:00+00:00",
-    "registered_user_count": 6,
-    "starting_player_count": 6
+    "start_datetime": "2026-08-18T06:45:00+00:00",
+    "registered_user_count": 1,
+    "starting_player_count": 1
   },
   {
     "id": 801030,
@@ -46030,14 +46020,14 @@
     "starting_player_count": 0
   },
   {
-    "id": 751052,
+    "id": 728896,
     "store_id": 2465,
     "name": "HM Constructed Tuesday",
     "category": "league",
     "event_status": "EVENT_FINISHED",
-    "start_datetime": "2026-09-01T06:45:00+00:00",
-    "registered_user_count": 7,
-    "starting_player_count": 7
+    "start_datetime": "2026-08-25T06:45:00+00:00",
+    "registered_user_count": 6,
+    "starting_player_count": 6
   },
   {
     "id": 801031,
@@ -46048,6 +46038,16 @@
     "start_datetime": "2026-09-01T06:45:00+00:00",
     "registered_user_count": 0,
     "starting_player_count": 0
+  },
+  {
+    "id": 751052,
+    "store_id": 2465,
+    "name": "HM Constructed Tuesday",
+    "category": "league",
+    "event_status": "EVENT_FINISHED",
+    "start_datetime": "2026-09-01T06:45:00+00:00",
+    "registered_user_count": 7,
+    "starting_player_count": 7
   },
   {
     "id": 800478,
@@ -46188,16 +46188,6 @@
     "start_datetime": "2026-11-24T05:45:00+00:00",
     "registered_user_count": 4,
     "starting_player_count": 4
-  },
-  {
-    "id": 1220940,
-    "store_id": 2465,
-    "name": "HM Constructed Tuesday",
-    "category": "league",
-    "event_status": "REGISTRATION_OPEN",
-    "start_datetime": "2026-12-15T05:45:00+00:00",
-    "registered_user_count": 0,
-    "starting_player_count": 0
   },
   {
     "id": 1231673,
@@ -46848,16 +46838,6 @@
     "start_datetime": "2026-10-24T04:00:00+00:00",
     "registered_user_count": 21,
     "starting_player_count": 21
-  },
-  {
-    "id": 1244947,
-    "store_id": 14356,
-    "name": "Lorcana Pin Trading at Jac's",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2026-11-07T04:00:00+00:00",
-    "registered_user_count": 26,
-    "starting_player_count": 26
   },
   {
     "id": 1259254,
@@ -50206,6 +50186,16 @@
     "category": "league",
     "event_status": "EVENT_FINISHED",
     "start_datetime": "2026-12-11T06:00:00+00:00",
+    "registered_user_count": 2,
+    "starting_player_count": 2
+  },
+  {
+    "id": 1329821,
+    "store_id": 57480,
+    "name": "friday magic",
+    "category": "league",
+    "event_status": "EVENT_FINISHED",
+    "start_datetime": "2026-12-18T06:00:00+00:00",
     "registered_user_count": 2,
     "starting_player_count": 2
   },
@@ -54320,7 +54310,7 @@
     "starting_player_count": 4
   },
   {
-    "id": 719869,
+    "id": 707850,
     "store_id": 3611,
     "name": "Friday Evening Weekly Play (Constructed)",
     "category": "league",
@@ -54330,7 +54320,7 @@
     "starting_player_count": 4
   },
   {
-    "id": 707850,
+    "id": 719869,
     "store_id": 3611,
     "name": "Friday Evening Weekly Play (Constructed)",
     "category": "league",
@@ -54540,16 +54530,6 @@
     "starting_player_count": 6
   },
   {
-    "id": 1237100,
-    "store_id": 3611,
-    "name": "Friday Evening Weekly Play (Constructed)",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2026-10-30T08:00:00+00:00",
-    "registered_user_count": 4,
-    "starting_player_count": 4
-  },
-  {
     "id": 1237101,
     "store_id": 3611,
     "name": "Friday Evening Weekly Play (Constructed)",
@@ -54558,6 +54538,16 @@
     "start_datetime": "2026-10-30T08:00:00+00:00",
     "registered_user_count": 6,
     "starting_player_count": 6
+  },
+  {
+    "id": 1237100,
+    "store_id": 3611,
+    "name": "Friday Evening Weekly Play (Constructed)",
+    "category": "league",
+    "event_status": "EVENT_FINISHED",
+    "start_datetime": "2026-10-30T08:00:00+00:00",
+    "registered_user_count": 4,
+    "starting_player_count": 4
   },
   {
     "id": 1259234,
@@ -54610,14 +54600,24 @@
     "starting_player_count": 9
   },
   {
+    "id": 1330660,
+    "store_id": 3611,
+    "name": "Friday Evening Unstructured / Player List Only",
+    "category": "league",
+    "event_status": "EVENT_FINISHED",
+    "start_datetime": "2026-12-18T08:00:00+00:00",
+    "registered_user_count": 6,
+    "starting_player_count": 6
+  },
+  {
     "id": 1251856,
     "store_id": 3611,
     "name": "Saturday Morning Hyperia City Set Championship",
     "category": "championship",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-01-08T22:30:00+00:00",
-    "registered_user_count": 8,
-    "starting_player_count": 8
+    "registered_user_count": 9,
+    "starting_player_count": 9
   },
   {
     "id": 155746,
@@ -62624,10 +62624,10 @@
     "store_id": 4265,
     "name": "[Shuffled Daw Park] Weekly Lorcana Locals",
     "category": "league",
-    "event_status": "REGISTRATION_OPEN",
+    "event_status": "EVENT_FINISHED",
     "start_datetime": "2026-12-18T08:15:00+00:00",
-    "registered_user_count": 2,
-    "starting_player_count": 2
+    "registered_user_count": 14,
+    "starting_player_count": 14
   },
   {
     "id": 1236510,
@@ -62706,6 +62706,16 @@
     "category": "league",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-02-05T08:15:00+00:00",
+    "registered_user_count": 0,
+    "starting_player_count": 0
+  },
+  {
+    "id": 1330130,
+    "store_id": 4265,
+    "name": "[Shuffled Daw Park] Weekly Lorcana Locals",
+    "category": "league",
+    "event_status": "REGISTRATION_OPEN",
+    "start_datetime": "2027-02-12T08:15:00+00:00",
     "registered_user_count": 0,
     "starting_player_count": 0
   },
@@ -64414,10 +64424,10 @@
     "store_id": 4357,
     "name": "Lorcana @ Sovereign Cards",
     "category": "league",
-    "event_status": "REGISTRATION_OPEN",
+    "event_status": "EVENT_FINISHED",
     "start_datetime": "2026-12-18T08:30:00+00:00",
-    "registered_user_count": 1,
-    "starting_player_count": 1
+    "registered_user_count": 12,
+    "starting_player_count": 12
   },
   {
     "id": 1316532,
@@ -66750,6 +66760,16 @@
     "starting_player_count": 0
   },
   {
+    "id": 1330628,
+    "store_id": 4525,
+    "name": "Thursday Evening Into the Inkdark Prerelease (Sealed)",
+    "category": "league",
+    "event_status": "REGISTRATION_OPEN",
+    "start_datetime": "2027-02-11T08:00:00+00:00",
+    "registered_user_count": 0,
+    "starting_player_count": 0
+  },
+  {
     "id": 155347,
     "store_id": 4526,
     "name": "TTW Gawler Weekly Constructed",
@@ -67790,16 +67810,6 @@
     "starting_player_count": 0
   },
   {
-    "id": 155349,
-    "store_id": 4527,
-    "name": "TTW Prospect Weekly Constructed",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2025-06-20T09:00:00+00:00",
-    "registered_user_count": 0,
-    "starting_player_count": 0
-  },
-  {
     "id": 156600,
     "store_id": 4527,
     "name": "Friday Evening Weekly Play (Constructed)",
@@ -67808,6 +67818,16 @@
     "start_datetime": "2025-06-20T09:00:00+00:00",
     "registered_user_count": 7,
     "starting_player_count": 7
+  },
+  {
+    "id": 155349,
+    "store_id": 4527,
+    "name": "TTW Prospect Weekly Constructed",
+    "category": "league",
+    "event_status": "EVENT_FINISHED",
+    "start_datetime": "2025-06-20T09:00:00+00:00",
+    "registered_user_count": 0,
+    "starting_player_count": 0
   },
   {
     "id": 172102,
@@ -67900,16 +67920,6 @@
     "starting_player_count": 5
   },
   {
-    "id": 204236,
-    "store_id": 4527,
-    "name": "Friday Evening Weekly Play (Constructed)",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2025-09-26T09:30:00+00:00",
-    "registered_user_count": 7,
-    "starting_player_count": 7
-  },
-  {
     "id": 204228,
     "store_id": 4527,
     "name": "Friday Evening Weekly Play (Constructed)",
@@ -67917,6 +67927,16 @@
     "event_status": "EVENT_FINISHED",
     "start_datetime": "2025-09-26T09:30:00+00:00",
     "registered_user_count": 0,
+    "starting_player_count": 7
+  },
+  {
+    "id": 204236,
+    "store_id": 4527,
+    "name": "Friday Evening Weekly Play (Constructed)",
+    "category": "league",
+    "event_status": "EVENT_FINISHED",
+    "start_datetime": "2025-09-26T09:30:00+00:00",
+    "registered_user_count": 7,
     "starting_player_count": 7
   },
   {
@@ -67970,16 +67990,6 @@
     "starting_player_count": 15
   },
   {
-    "id": 227673,
-    "store_id": 4527,
-    "name": "TTW Prospect Whispers in the Well - Prerelease (Sealed)",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2025-11-08T00:30:00+00:00",
-    "registered_user_count": 5,
-    "starting_player_count": 6
-  },
-  {
     "id": 227679,
     "store_id": 4527,
     "name": "TTW Prospect Whispers in the Well - Prerelease (Pack Rush)",
@@ -67988,6 +67998,16 @@
     "start_datetime": "2025-11-08T00:30:00+00:00",
     "registered_user_count": 0,
     "starting_player_count": 0
+  },
+  {
+    "id": 227673,
+    "store_id": 4527,
+    "name": "TTW Prospect Whispers in the Well - Prerelease (Sealed)",
+    "category": "league",
+    "event_status": "EVENT_FINISHED",
+    "start_datetime": "2025-11-08T00:30:00+00:00",
+    "registered_user_count": 5,
+    "starting_player_count": 6
   },
   {
     "id": 263318,
@@ -68356,6 +68376,16 @@
     "category": "league",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-02-05T08:00:00+00:00",
+    "registered_user_count": 0,
+    "starting_player_count": 0
+  },
+  {
+    "id": 1330489,
+    "store_id": 4527,
+    "name": "[PROSPECT] Disney Lorcana - Weekly Core Constructed February 12, 2027",
+    "category": "league",
+    "event_status": "REGISTRATION_OPEN",
+    "start_datetime": "2027-02-12T08:00:00+00:00",
     "registered_user_count": 0,
     "starting_player_count": 0
   },
@@ -69020,6 +69050,16 @@
     "starting_player_count": 6
   },
   {
+    "id": 1329762,
+    "store_id": 4569,
+    "name": "TCG Collector NZ Lorcana Weekly Play",
+    "category": "league",
+    "event_status": "EVENT_FINISHED",
+    "start_datetime": "2026-12-18T05:30:00+00:00",
+    "registered_user_count": 6,
+    "starting_player_count": 6
+  },
+  {
     "id": 1250871,
     "store_id": 4569,
     "name": "Sunday Morning Hyperia City Set Championship",
@@ -69570,16 +69610,6 @@
     "starting_player_count": 6
   },
   {
-    "id": 943838,
-    "store_id": 4665,
-    "name": "Sunday Afternoon The Great Hunny Rescue Celebration",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2026-10-04T05:00:00+00:00",
-    "registered_user_count": 6,
-    "starting_player_count": 6
-  },
-  {
     "id": 957703,
     "store_id": 4665,
     "name": "Sunday Lorcana league",
@@ -69588,6 +69618,16 @@
     "start_datetime": "2026-10-04T05:00:00+00:00",
     "registered_user_count": 7,
     "starting_player_count": 7
+  },
+  {
+    "id": 943838,
+    "store_id": 4665,
+    "name": "Sunday Afternoon The Great Hunny Rescue Celebration",
+    "category": "league",
+    "event_status": "EVENT_FINISHED",
+    "start_datetime": "2026-10-04T05:00:00+00:00",
+    "registered_user_count": 6,
+    "starting_player_count": 6
   },
   {
     "id": 1074319,
@@ -69648,16 +69688,6 @@
     "start_datetime": "2026-11-02T05:00:00+00:00",
     "registered_user_count": 11,
     "starting_player_count": 11
-  },
-  {
-    "id": 1247661,
-    "store_id": 4665,
-    "name": "Deckbuilding Workshop",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2026-11-06T23:30:00+00:00",
-    "registered_user_count": 5,
-    "starting_player_count": 5
   },
   {
     "id": 957708,
@@ -69940,9 +69970,9 @@
     "starting_player_count": 0
   },
   {
-    "id": 1305953,
+    "id": 1305391,
     "store_id": 4665,
-    "name": "Sunday Lorcana league",
+    "name": "Pack Rush",
     "category": "league",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-01-31T05:00:00+00:00",
@@ -69950,9 +69980,9 @@
     "starting_player_count": 0
   },
   {
-    "id": 1305391,
+    "id": 1305953,
     "store_id": 4665,
-    "name": "Pack Rush",
+    "name": "Sunday Lorcana league",
     "category": "league",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-01-31T05:00:00+00:00",
@@ -69996,6 +70026,16 @@
     "category": "league",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-02-08T05:00:00+00:00",
+    "registered_user_count": 0,
+    "starting_player_count": 0
+  },
+  {
+    "id": 1330380,
+    "store_id": 4665,
+    "name": "Monday Afternoon Lorcana",
+    "category": "league",
+    "event_status": "REGISTRATION_OPEN",
+    "start_datetime": "2027-02-12T05:00:00+00:00",
     "registered_user_count": 0,
     "starting_player_count": 0
   },
@@ -70558,26 +70598,6 @@
     "start_datetime": "2026-11-11T07:30:00+00:00",
     "registered_user_count": 5,
     "starting_player_count": 5
-  },
-  {
-    "id": 1244229,
-    "store_id": 14525,
-    "name": "Wednesday Locals",
-    "category": "league",
-    "event_status": "REGISTRATION_OPEN",
-    "start_datetime": "2026-11-18T07:30:00+00:00",
-    "registered_user_count": 0,
-    "starting_player_count": 0
-  },
-  {
-    "id": 1244230,
-    "store_id": 14525,
-    "name": "Wednesday Locals",
-    "category": "league",
-    "event_status": "REGISTRATION_OPEN",
-    "start_datetime": "2026-11-25T07:30:00+00:00",
-    "registered_user_count": 0,
-    "starting_player_count": 0
   },
   {
     "id": 1297825,
@@ -71710,16 +71730,6 @@
     "starting_player_count": 11
   },
   {
-    "id": 228407,
-    "store_id": 4778,
-    "name": "Friday Evening Weekly Play (Constructed)",
-    "category": "league",
-    "event_status": "EVENT_FINISHED",
-    "start_datetime": "2025-10-17T08:00:00+00:00",
-    "registered_user_count": 20,
-    "starting_player_count": 20
-  },
-  {
     "id": 228406,
     "store_id": 4778,
     "name": "Friday Evening Weekly Play (Constructed)",
@@ -71728,6 +71738,16 @@
     "start_datetime": "2025-10-17T08:00:00+00:00",
     "registered_user_count": 1,
     "starting_player_count": 1
+  },
+  {
+    "id": 228407,
+    "store_id": 4778,
+    "name": "Friday Evening Weekly Play (Constructed)",
+    "category": "league",
+    "event_status": "EVENT_FINISHED",
+    "start_datetime": "2025-10-17T08:00:00+00:00",
+    "registered_user_count": 20,
+    "starting_player_count": 20
   },
   {
     "id": 182473,
@@ -72940,24 +72960,24 @@
     "starting_player_count": 6
   },
   {
-    "id": 1226333,
-    "store_id": 4778,
-    "name": "Friday Lorcana @ The Games District",
-    "category": "league",
-    "event_status": "REGISTRATION_OPEN",
-    "start_datetime": "2026-12-18T08:00:00+00:00",
-    "registered_user_count": 1,
-    "starting_player_count": 1
-  },
-  {
     "id": 1292416,
     "store_id": 4778,
     "name": "Friday Evening World Championship Celebration: Infinity",
     "category": "championship",
-    "event_status": "REGISTRATION_OPEN",
+    "event_status": "EVENT_FINISHED",
     "start_datetime": "2026-12-18T08:00:00+00:00",
-    "registered_user_count": 4,
-    "starting_player_count": 4
+    "registered_user_count": 12,
+    "starting_player_count": 14
+  },
+  {
+    "id": 1226333,
+    "store_id": 4778,
+    "name": "Friday Lorcana @ The Games District",
+    "category": "league",
+    "event_status": "EVENT_FINISHED",
+    "start_datetime": "2026-12-18T08:00:00+00:00",
+    "registered_user_count": 3,
+    "starting_player_count": 3
   },
   {
     "id": 1233544,
@@ -73126,6 +73146,16 @@
     "category": "league",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2027-02-10T08:00:00+00:00",
+    "registered_user_count": 0,
+    "starting_player_count": 0
+  },
+  {
+    "id": 1330423,
+    "store_id": 4778,
+    "name": "Friday Lorcana @ The Games District",
+    "category": "league",
+    "event_status": "REGISTRATION_OPEN",
+    "start_datetime": "2027-02-12T08:00:00+00:00",
     "registered_user_count": 0,
     "starting_player_count": 0
   },
@@ -74276,8 +74306,8 @@
     "category": "league",
     "event_status": "REGISTRATION_OPEN",
     "start_datetime": "2026-12-19T04:30:00+00:00",
-    "registered_user_count": 1,
-    "starting_player_count": 1
+    "registered_user_count": 2,
+    "starting_player_count": 2
   },
   {
     "id": 1237810,
@@ -76934,10 +76964,10 @@
     "store_id": 35245,
     "name": "Ultra Rare Friday Night Ink!",
     "category": "league",
-    "event_status": "REGISTRATION_OPEN",
+    "event_status": "EVENT_FINISHED",
     "start_datetime": "2026-12-18T07:30:00+00:00",
-    "registered_user_count": 3,
-    "starting_player_count": 3
+    "registered_user_count": 7,
+    "starting_player_count": 7
   },
   {
     "id": 1240468,
@@ -80404,10 +80434,10 @@
     "store_id": 5252,
     "name": "Lorcana Coconut @ Vault Games Clayfield - December 18, 2026",
     "category": "league",
-    "event_status": "REGISTRATION_OPEN",
+    "event_status": "EVENT_FINISHED",
     "start_datetime": "2026-12-18T08:30:00+00:00",
-    "registered_user_count": 0,
-    "starting_player_count": 0
+    "registered_user_count": 2,
+    "starting_player_count": 2
   },
   {
     "id": 1296533,
