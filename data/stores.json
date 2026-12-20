@@ -427,7 +427,7 @@
     "name": "Card Merchant Nelson",
     "country": "NZ",
     "state": "NZ",
-    "full_address": "131 Hardy Street, Nelson, 7010, NZ",
+    "full_address": "131 Hardy Street\nNELSON 7010\nNEW ZEALAND",
     "latitude": -41.2739893,
     "longitude": 173.2822704
   },
@@ -1080,20 +1080,20 @@
     "longitude": 151.0053476
   },
   {
-    "id": 57160,
-    "name": "Games Lab",
-    "country": "NZ",
-    "state": "NZ",
-    "full_address": "223B Green Lane West, Epsom, Auckland 1051, New Zealand",
-    "latitude": -36.8928485,
-    "longitude": 174.7789631
-  },
-  {
     "id": 1990,
     "name": "Games Lab",
     "country": "NZ",
     "state": "NZ",
     "full_address": "223B Green Lane West\nAUCKLAND 1051\nNEW ZEALAND",
+    "latitude": -36.8928485,
+    "longitude": 174.7789631
+  },
+  {
+    "id": 57160,
+    "name": "Games Lab",
+    "country": "NZ",
+    "state": "NZ",
+    "full_address": "223B Green Lane West, Epsom, Auckland 1051, New Zealand",
     "latitude": -36.8928485,
     "longitude": 174.7789631
   },
@@ -1278,7 +1278,7 @@
     "longitude": 144.217894
   },
   {
-    "id": 2222,
+    "id": 16505,
     "name": "Good Games Adelaide",
     "country": "AU",
     "state": "SA",
@@ -1287,7 +1287,7 @@
     "longitude": 138.6030835
   },
   {
-    "id": 16505,
+    "id": 2222,
     "name": "Good Games Adelaide",
     "country": "AU",
     "state": "SA",
@@ -1876,9 +1876,9 @@
     "name": "Hobby Lords Wellington",
     "country": "NZ",
     "state": "NZ",
-    "full_address": "191 High Street, Hutt Central, 6035, NZ",
-    "latitude": -41.2090851,
-    "longitude": 174.902965
+    "full_address": "174 High Street, Lower Hutt, Wellington, 5010, NZ",
+    "latitude": -41.2095849,
+    "longitude": 174.9027793
   },
   {
     "id": 2465,
@@ -2142,15 +2142,6 @@
     "longitude": 151.2037718
   },
   {
-    "id": 54020,
-    "name": "Lion's Den Collectibles Bonnyrigg",
-    "country": "AU",
-    "state": "NSW",
-    "full_address": "100 Bonnyrigg Ave, Bonnyrigg NSW 2177, Australia",
-    "latitude": -33.8864267,
-    "longitude": 150.8886943
-  },
-  {
     "id": 24546,
     "name": "Lion's Den Collectibles Bonnyrigg",
     "country": "AU",
@@ -2158,6 +2149,15 @@
     "full_address": "Bonnyrigg Plaza, Shop 11B/100 Bonnyrigg Ave, Bonnyrigg NSW 2177, Australia",
     "latitude": -33.8876529,
     "longitude": 150.8868969
+  },
+  {
+    "id": 54020,
+    "name": "Lion's Den Collectibles Bonnyrigg",
+    "country": "AU",
+    "state": "NSW",
+    "full_address": "100 Bonnyrigg Ave, Bonnyrigg NSW 2177, Australia",
+    "latitude": -33.8864267,
+    "longitude": 150.8886943
   },
   {
     "id": 24548,
@@ -2452,7 +2452,7 @@
     "name": "Nedzvault",
     "country": "AU",
     "state": "NSW",
-    "full_address": "shop 6/152 Henry Lawson Ave, Werrington County NSW 2747, Australia",
+    "full_address": "152 Henry Lawson Avenue, Shop 6\nWERRINGTON COUNTY NSW 2747\nAUSTRALIA",
     "latitude": -33.7453301,
     "longitude": 150.7411084
   },
@@ -3244,9 +3244,9 @@
     "name": "The Games District",
     "country": "AU",
     "state": "VIC",
-    "full_address": "unit 4/7-11 Lindon Ct, Tullamarine VIC 3043, Australia",
-    "latitude": -37.7108023,
-    "longitude": 144.8509798
+    "full_address": "55 Parer Road, Unit 2, Airport West, VIC, 3042, AU",
+    "latitude": -37.7202801,
+    "longitude": 144.8860288
   },
   {
     "id": 24923,
@@ -3303,15 +3303,6 @@
     "longitude": 145.7771636
   },
   {
-    "id": 16907,
-    "name": "T One Australia (Keon Park Station Store)",
-    "country": "AU",
-    "state": "VIC",
-    "full_address": "23 Johnson St, Reservoir VIC 3073, Australia",
-    "latitude": -37.696729399999995,
-    "longitude": 145.01233009999999
-  },
-  {
     "id": 17854,
     "name": "T One Australia (Keon Park Station Store)",
     "country": "AU",
@@ -3319,6 +3310,15 @@
     "full_address": "U57/7 Dalton Rd\nTHOMASTOWN VIC 3074\nAUSTRALIA",
     "latitude": -37.6967294,
     "longitude": 145.0123301
+  },
+  {
+    "id": 16907,
+    "name": "T One Australia (Keon Park Station Store)",
+    "country": "AU",
+    "state": "VIC",
+    "full_address": "23 Johnson St, Reservoir VIC 3073, Australia",
+    "latitude": -37.696729399999995,
+    "longitude": 145.01233009999999
   },
   {
     "id": 39739,
