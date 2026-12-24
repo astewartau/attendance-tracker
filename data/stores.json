@@ -76,7 +76,7 @@
     "name": "anything tcg",
     "country": "AU",
     "state": "NSW",
-    "full_address": "10/46 Wellington Rd, south granville 2141, South Granville, NSW, 2142, AU",
+    "full_address": "46 Wellington Road\nSOUTH GRANVILLE NSW 2142\nAUSTRALIA",
     "latitude": -33.863257,
     "longitude": 151.0114123
   },
@@ -387,7 +387,7 @@
     "longitude": 173.9566787
   },
   {
-    "id": 687,
+    "id": 16574,
     "name": "Card Merchant Christchurch",
     "country": "NZ",
     "state": "NZ",
@@ -396,7 +396,7 @@
     "longitude": 172.6121556
   },
   {
-    "id": 16574,
+    "id": 687,
     "name": "Card Merchant Christchurch",
     "country": "NZ",
     "state": "NZ",
@@ -927,15 +927,6 @@
     "longitude": 151.2394113
   },
   {
-    "id": 68906,
-    "name": "Flinch Coffee & Play",
-    "country": "AU",
-    "state": "VIC",
-    "full_address": "560 High St, Thornbury VIC 3071, Australia",
-    "latitude": -37.7629506,
-    "longitude": 145.0002346
-  },
-  {
     "id": 1626,
     "name": "Flinch Coffee & Play",
     "country": "AU",
@@ -943,6 +934,15 @@
     "full_address": "560 High Street\nMELBOURNE VIC 3071\nAUSTRALIA",
     "latitude": -37.762909261045515,
     "longitude": 145.00000042251153
+  },
+  {
+    "id": 68906,
+    "name": "Flinch Coffee & Play",
+    "country": "AU",
+    "state": "VIC",
+    "full_address": "560 High St, Thornbury VIC 3071, Australia",
+    "latitude": -37.7629506,
+    "longitude": 145.0002346
   },
   {
     "id": 16331,
@@ -1278,7 +1278,7 @@
     "longitude": 144.217894
   },
   {
-    "id": 2222,
+    "id": 16505,
     "name": "Good Games Adelaide",
     "country": "AU",
     "state": "SA",
@@ -1287,7 +1287,7 @@
     "longitude": 138.6030835
   },
   {
-    "id": 16505,
+    "id": 2222,
     "name": "Good Games Adelaide",
     "country": "AU",
     "state": "SA",
@@ -1876,9 +1876,9 @@
     "name": "Hobby Lords Wellington",
     "country": "NZ",
     "state": "NZ",
-    "full_address": "191 High Street, Hutt Central, 6035, NZ",
-    "latitude": -41.2090851,
-    "longitude": 174.902965
+    "full_address": "174 High Street, Lower Hutt, Wellington, 5010, NZ",
+    "latitude": -41.2095849,
+    "longitude": 174.9027793
   },
   {
     "id": 2465,
@@ -1953,15 +1953,6 @@
     "longitude": 172.5996917
   },
   {
-    "id": 36982,
-    "name": "Irresistible Force",
-    "country": "AU",
-    "state": "QLD",
-    "full_address": "Shop 17/2 Grevillea St, Tanah Merah QLD 4128, Australia",
-    "latitude": -27.6626982,
-    "longitude": 153.1703521
-  },
-  {
     "id": 16338,
     "name": "Irresistible Force",
     "country": "AU",
@@ -1969,6 +1960,15 @@
     "full_address": "Shop 17/2 Grevillea St, Tanah Merah QLD 4128, Australia",
     "latitude": -27.66274959999999,
     "longitude": 153.1703824
+  },
+  {
+    "id": 36982,
+    "name": "Irresistible Force",
+    "country": "AU",
+    "state": "QLD",
+    "full_address": "Shop 17/2 Grevillea St, Tanah Merah QLD 4128, Australia",
+    "latitude": -27.6626982,
+    "longitude": 153.1703521
   },
   {
     "id": 65538,
@@ -2398,18 +2398,9 @@
     "name": "More Than Meeples",
     "country": "AU",
     "state": "QLD",
-    "full_address": "455 Brunswick Street\nFORTITUDE VALLEY QLD 4006\nAUSTRALIA",
+    "full_address": "17c/455 Brunswick St, Fortitude Valley QLD 4006, Australia",
     "latitude": -27.4604493,
     "longitude": 153.03731299999998
-  },
-  {
-    "id": 24192,
-    "name": "Mr Tofu Card Store",
-    "country": "NZ",
-    "state": "NZ",
-    "full_address": "30/90A Hobsonville Road, Auckland, 0618, NZ",
-    "latitude": -36.8107131,
-    "longitude": 174.6323212
   },
   {
     "id": 24605,
@@ -2419,6 +2410,15 @@
     "full_address": "90 Hobsonville Road, Hobsonville, Auckland 0618, New Zealand",
     "latitude": -36.8128906,
     "longitude": 174.6324972
+  },
+  {
+    "id": 24192,
+    "name": "Mr Tofu Card Store",
+    "country": "NZ",
+    "state": "NZ",
+    "full_address": "30/90A Hobsonville Road, Auckland, 0618, NZ",
+    "latitude": -36.8107131,
+    "longitude": 174.6323212
   },
   {
     "id": 29734,
@@ -2713,9 +2713,9 @@
     "name": "Realms of Magic and Miniatures",
     "country": "AU",
     "state": "QLD",
-    "full_address": "7 Castlemaine Street, KIRWAN, Townsville, QLD, 4817, AU",
-    "latitude": -19.300358,
-    "longitude": 146.7350218
+    "full_address": "3 Tavern Street, Townsville, QLD, 4817, AU",
+    "latitude": -19.3020353,
+    "longitude": 146.7346863
   },
   {
     "id": 18934,
@@ -3303,15 +3303,6 @@
     "longitude": 145.7771636
   },
   {
-    "id": 16907,
-    "name": "T One Australia (Keon Park Station Store)",
-    "country": "AU",
-    "state": "VIC",
-    "full_address": "23 Johnson St, Reservoir VIC 3073, Australia",
-    "latitude": -37.696729399999995,
-    "longitude": 145.01233009999999
-  },
-  {
     "id": 17854,
     "name": "T One Australia (Keon Park Station Store)",
     "country": "AU",
@@ -3319,6 +3310,15 @@
     "full_address": "U57/7 Dalton Rd\nTHOMASTOWN VIC 3074\nAUSTRALIA",
     "latitude": -37.6967294,
     "longitude": 145.0123301
+  },
+  {
+    "id": 16907,
+    "name": "T One Australia (Keon Park Station Store)",
+    "country": "AU",
+    "state": "VIC",
+    "full_address": "23 Johnson St, Reservoir VIC 3073, Australia",
+    "latitude": -37.696729399999995,
+    "longitude": 145.01233009999999
   },
   {
     "id": 39739,
@@ -3405,8 +3405,8 @@
     "id": 19270,
     "name": "Underground Games",
     "country": "AU",
-    "state": "Unknown",
-    "full_address": "Shop 12 Exchange Arcade , Broken Hill, NS, 2880, AU",
+    "state": "NSW",
+    "full_address": "48 Darling St, Wentworth NSW 2648, Australia",
     "latitude": -34.107372999999995,
     "longitude": 141.91892909999999
   },
