@@ -927,15 +927,6 @@
     "longitude": 151.2394113
   },
   {
-    "id": 68906,
-    "name": "Flinch Coffee & Play",
-    "country": "AU",
-    "state": "VIC",
-    "full_address": "560 High St, Thornbury VIC 3071, Australia",
-    "latitude": -37.7629506,
-    "longitude": 145.0002346
-  },
-  {
     "id": 1626,
     "name": "Flinch Coffee & Play",
     "country": "AU",
@@ -943,6 +934,15 @@
     "full_address": "560 High Street\nMELBOURNE VIC 3071\nAUSTRALIA",
     "latitude": -37.762909261045515,
     "longitude": 145.00000042251153
+  },
+  {
+    "id": 68906,
+    "name": "Flinch Coffee & Play",
+    "country": "AU",
+    "state": "VIC",
+    "full_address": "560 High St, Thornbury VIC 3071, Australia",
+    "latitude": -37.7629506,
+    "longitude": 145.0002346
   },
   {
     "id": 16331,
@@ -1080,20 +1080,20 @@
     "longitude": 151.0053476
   },
   {
-    "id": 1990,
-    "name": "Games Lab",
-    "country": "NZ",
-    "state": "NZ",
-    "full_address": "223B Green Lane West\nAUCKLAND 1051\nNEW ZEALAND",
-    "latitude": -36.8928485,
-    "longitude": 174.7789631
-  },
-  {
     "id": 57160,
     "name": "Games Lab",
     "country": "NZ",
     "state": "NZ",
     "full_address": "223B Green Lane West, Epsom, Auckland 1051, New Zealand",
+    "latitude": -36.8928485,
+    "longitude": 174.7789631
+  },
+  {
+    "id": 1990,
+    "name": "Games Lab",
+    "country": "NZ",
+    "state": "NZ",
+    "full_address": "223B Green Lane West\nAUCKLAND 1051\nNEW ZEALAND",
     "latitude": -36.8928485,
     "longitude": 174.7789631
   },
@@ -1876,9 +1876,9 @@
     "name": "Hobby Lords Wellington",
     "country": "NZ",
     "state": "NZ",
-    "full_address": "174 High Street, Lower Hutt, Wellington, 5010, NZ",
-    "latitude": -41.2095849,
-    "longitude": 174.9027793
+    "full_address": "191 High Street, Hutt Central, 6035, NZ",
+    "latitude": -41.2090851,
+    "longitude": 174.902965
   },
   {
     "id": 2465,
@@ -2038,7 +2038,7 @@
     "name": "Just Card Stuff",
     "country": "AU",
     "state": "QLD",
-    "full_address": "19/10 Naves Drive, Coomera, QLD, 4209, AU",
+    "full_address": "6 Ellis Way, unit 7, Upper Coomera, QLD, 4209, AU",
     "latitude": -27.8268299,
     "longitude": 153.3313403
   },
@@ -2142,15 +2142,6 @@
     "longitude": 151.2037718
   },
   {
-    "id": 54020,
-    "name": "Lion's Den Collectibles Bonnyrigg",
-    "country": "AU",
-    "state": "NSW",
-    "full_address": "100 Bonnyrigg Ave, Bonnyrigg NSW 2177, Australia",
-    "latitude": -33.8864267,
-    "longitude": 150.8886943
-  },
-  {
     "id": 24546,
     "name": "Lion's Den Collectibles Bonnyrigg",
     "country": "AU",
@@ -2158,6 +2149,15 @@
     "full_address": "Bonnyrigg Plaza, Shop 11B/100 Bonnyrigg Ave, Bonnyrigg NSW 2177, Australia",
     "latitude": -33.8876529,
     "longitude": 150.8868969
+  },
+  {
+    "id": 54020,
+    "name": "Lion's Den Collectibles Bonnyrigg",
+    "country": "AU",
+    "state": "NSW",
+    "full_address": "100 Bonnyrigg Ave, Bonnyrigg NSW 2177, Australia",
+    "latitude": -33.8864267,
+    "longitude": 150.8886943
   },
   {
     "id": 24548,
@@ -2403,15 +2403,6 @@
     "longitude": 153.03731299999998
   },
   {
-    "id": 24192,
-    "name": "Mr Tofu Card Store",
-    "country": "NZ",
-    "state": "NZ",
-    "full_address": "30/90A Hobsonville Road, Auckland, 0618, NZ",
-    "latitude": -36.8107131,
-    "longitude": 174.6323212
-  },
-  {
     "id": 24605,
     "name": "Mr Tofu Card Store",
     "country": "NZ",
@@ -2419,6 +2410,15 @@
     "full_address": "90 Hobsonville Road, Hobsonville, Auckland 0618, New Zealand",
     "latitude": -36.8128906,
     "longitude": 174.6324972
+  },
+  {
+    "id": 24192,
+    "name": "Mr Tofu Card Store",
+    "country": "NZ",
+    "state": "NZ",
+    "full_address": "30/90A Hobsonville Road, Auckland, 0618, NZ",
+    "latitude": -36.8107131,
+    "longitude": 174.6323212
   },
   {
     "id": 29734,
@@ -2452,7 +2452,7 @@
     "name": "Nedzvault",
     "country": "AU",
     "state": "NSW",
-    "full_address": "152 Henry Lawson Avenue, Shop 6\nWERRINGTON COUNTY NSW 2747\nAUSTRALIA",
+    "full_address": "shop 6/152 Henry Lawson Ave, Werrington County NSW 2747, Australia",
     "latitude": -33.7453301,
     "longitude": 150.7411084
   },
@@ -2713,9 +2713,9 @@
     "name": "Realms of Magic and Miniatures",
     "country": "AU",
     "state": "QLD",
-    "full_address": "3 Tavern Street, Townsville, QLD, 4817, AU",
-    "latitude": -19.3020353,
-    "longitude": 146.7346863
+    "full_address": "7 Castlemaine Street, KIRWAN, Townsville, QLD, 4817, AU",
+    "latitude": -19.300358,
+    "longitude": 146.7350218
   },
   {
     "id": 18934,
@@ -3244,9 +3244,9 @@
     "name": "The Games District",
     "country": "AU",
     "state": "VIC",
-    "full_address": "unit 4/7-11 Lindon Ct, Tullamarine VIC 3043, Australia",
-    "latitude": -37.7108023,
-    "longitude": 144.8509798
+    "full_address": "55 Parer Road, Unit 2, Airport West, VIC, 3042, AU",
+    "latitude": -37.7202801,
+    "longitude": 144.8860288
   },
   {
     "id": 24923,
